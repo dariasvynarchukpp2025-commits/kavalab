@@ -167,6 +167,10 @@ function initContacts() {
   };
   form.phone.addEventListener('input', e => { e.target.value = maskPhone(e.target.value); });
   form.querySelectorAll('input,textarea').forEach(el => el.addEventListener('blur', () => check(el)));
+    // Якщо поле позначене помилковим, перевіряємо його під час набору
+  form.querySelectorAll('input,textarea').forEach(el => el.addEventListener('input', () => {
+    if (el.getAttribute('aria-invalid') === 'true') check(el);
+  }));
   form.addEventListener('submit', e => {
     e.preventDefault();
     const ok = [...form.querySelectorAll('input,textarea')].map(check).every(Boolean);
