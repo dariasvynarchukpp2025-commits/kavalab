@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Меню — КаваLab</title>
+  <meta name="description" content="Меню кав'ярні КаваLab: класична кава, напої з молоком, авторські та безкавові напої.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Меню — КаваLab">
+  <meta property="og:description" content="Меню кав'ярні КаваLab: класична кава, напої з молоком, авторські та безкавові напої.">
+  <meta property="og:image" content="og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/logo.svg">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="js/app.js"></script>
+</head>
+<body data-page="menu" class="flex min-h-screen flex-col bg-amber-50 text-stone-800 dark:bg-stone-900 dark:text-stone-100">
+  <a href="#main" class="sr-only focus:not-sr-only focus:p-2">Перейти до вмісту</a>
+  <header id="site-header" class="sticky top-0 z-20 bg-amber-100/95 shadow dark:bg-stone-800/95"></header>
+  <main id="main" class="mx-auto w-full max-w-6xl grow px-4 py-10">
+    <h1 class="text-3xl font-extrabold">Меню</h1>
+    <p class="mt-2">Обери категорію або одразу переходь до конструктора.</p>
+    <div id="filters" class="my-6 flex flex-wrap gap-2" role="group" aria-label="Категорії"></div>
+    <div id="menu-list" data-needs-data class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </main>
+  <footer id="site-footer" class="bg-amber-100 dark:bg-stone-800"></footer>
+</body></html>
