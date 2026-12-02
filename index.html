@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html lang="uk">
-    <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -42,6 +39,10 @@
   <script defer src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="js/app.js"></script>
+    <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body data-page="home" class="flex min-h-screen flex-col bg-amber-50 text-stone-800 dark:bg-stone-900 dark:text-stone-100">
   <a href="#main" class="sr-only focus:not-sr-only focus:p-2">Перейти до вмісту</a>
@@ -63,7 +64,7 @@
       <h2 id="offers-h" class="mb-6 text-2xl font-bold">Пропозиції для відвідувачів</h2>
       <div id="offers-slider" class="swiper pb-10" data-needs-data><div id="offers" class="swiper-wrapper"></div><div class="swiper-pagination"></div></div>
     </section>
-    <section class="bg-amber-100 py-12 dark:bg-stone-800"><div class="mx-auto grid max-w-6xl gap-6 px-4 md:grid-cols-3">
+    <section aria-labelledby="features-h" class="bg-amber-100 py-12 dark:bg-stone-800"><h2 id="features-h" class="sr-only">Наші переваги</h2><div class="mx-auto grid max-w-6xl gap-6 px-4 md:grid-cols-3">
       <article><h3 class="font-bold">🌱 Свіжий обсмаж</h3><p>Зерна з невеликих обсмажчиків, щотижня нова партія.</p></article>
       <article><h3 class="font-bold">🥛 Альтернативне молоко</h3><p>Вівсяне, мигдальне, кокосове та безлактозне без обмежень.</p></article>
       <article><h3 class="font-bold">💸 Прозора ціна</h3><p>Кожна добавка має ціну — жодних сюрпризів на касі.</p></article>
