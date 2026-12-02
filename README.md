@@ -1,7 +1,51 @@
 # КаваLab — сайт кав'ярні (навчальний MVP)
 
+Сайт кав'ярні, де відвідувач переглядає меню, збирає власний напій і одразу бачить ціну.
+
 **Живий сайт:** https://kavalab-eta.vercel.app/
-HTML5 · Tailwind CSS (CDN) · чистий JavaScript · Swiper (CDN) · data.json (fetch).
-Запуск: відкрити папку у VS Code → Live Server (fetch не працює з file://).
-Сторінки: index, menu, builder (конструктор напою), contacts (форма з RegEx).
-Деплой: Vercel (автодеплой після git push у main), build command порожній.
+
+## Сторінки
+
+- `index.html` — головна, банер і слайдер пропозицій
+- `menu.html` — меню з фільтром за категоріями
+- `builder.html` — конструктор напою
+- `contacts.html` — форма зворотного зв'язку
+
+## Функції
+
+- Конструктор: напій, об'єм, молоко, сиропи (з лімітом), добавки, кількість, підрахунок ціни, вікно демо-замовлення
+- Перевірка форми регулярними виразами та маска телефону
+- Світла й темна тема зі збереженням у localStorage
+- Завантаження даних із `data.json` (fetch, async/await) з повідомленням про помилку
+- Адаптивна верстка та мобільне меню
+
+## Технології та сторонні сервіси
+
+- HTML5, чистий JavaScript
+- Tailwind CSS 3.4 (CDN)
+- Swiper 11 (CDN)
+- Vercel (хостинг) і Vercel Web Analytics
+- GitHub Actions (перевірки та деплой)
+
+## Структура
+
+```
+js/app.js    — логіка сайту
+data.json    — напої, опції конструктора, пропозиції
+images/      — зображення та логотип
+.github/workflows/ci.yml — CI/CD
+```
+
+## Запуск локально
+
+1. `git clone https://github.com/dariasvynarchukpp2025-commits/kavalab.git`
+2. Відкрити папку у VS Code.
+3. Запустити `index.html` через Live Server (fetch не працює з `file://`).
+
+## CI/CD
+
+Після кожного push у `main` GitHub Actions перевіряє синтаксис JavaScript, `data.json` і наявність сторінок. Якщо перевірки успішні, сайт публікується на Vercel.
+
+## Обмеження
+
+Замовлення та форма демонстраційні: дані нікуди не надсилаються.
